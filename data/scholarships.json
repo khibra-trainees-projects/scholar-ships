@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "منحة المستقبل للتقنية",
+    "title_en": "Future Technology Scholarship",
+    "country": "تركيا",
+    "country_en": "Turkey",
+    "degree": "بكالوريوس",
+    "degree_en": "Bachelor",
+    "major": "علوم الحاسوب",
+    "major_en": "Computer Science",
+    "deadline": "2027-04-30",
+    "language": "B2 أو ما يعادله",
+    "description": "منحة افتراضية لأغراض العرض والاختبار فقط.",
+    "description_en": "Fictional scholarship for demonstration and testing only."
+  },
+  {
+    "id": 2,
+    "title": "برنامج التميز الأكاديمي",
+    "title_en": "Academic Excellence Program",
+    "country": "ماليزيا",
+    "country_en": "Malaysia",
+    "degree": "ماجستير",
+    "degree_en": "Master",
+    "major": "إدارة الأعمال",
+    "major_en": "Business Administration",
+    "deadline": "2027-06-15",
+    "language": "B2 أو ما يعادله",
+    "description": "بيانات تجريبية لا تمثل فرصة حقيقية.",
+    "description_en": "Sample data; this is not a real opportunity."
+  },
+  {
+    "id": 3,
+    "title": "منحة الابتكار والبحث",
+    "title_en": "Innovation & Research Scholarship",
+    "country": "الأردن",
+    "country_en": "Jordan",
+    "degree": "دكتوراه",
+    "degree_en": "PhD",
+    "major": "الهندسة",
+    "major_en": "Engineering",
+    "deadline": "2027-08-01",
+    "language": "لا يوجد شرط محدد",
+    "description": "مثال وهمي لا يجوز الاعتماد عليه للتقديم.",
+    "description_en": "Fictional example; do not rely on it for an application."
+  },
+  {
+    "id": 4,
+    "title": "منحة المهارات الرقمية",
+    "title_en": "Digital Skills Scholarship",
+    "country": "الإمارات",
+    "country_en": "UAE",
+    "degree": "دبلوم",
+    "degree_en": "Diploma",
+    "major": "التصميم الرقمي",
+    "major_en": "Digital Design",
+    "deadline": "2027-03-20",
+    "language": "B1 أو ما يعادله",
+    "description": "بيانات توضيحية لاختبار البحث والتصفية.",
+    "description_en": "Illustrative data for search and filter testing."
+  }
+]
